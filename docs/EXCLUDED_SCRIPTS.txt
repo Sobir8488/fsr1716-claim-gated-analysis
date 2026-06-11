@@ -1,0 +1,7 @@
+The uploaded source archive contained backup, patch, and superseded helper scripts. They are not included in this curated software release:
+
+- Pre-patch backup of the primary pipeline.
+- One-time maintenance patch used to update the working pipeline.
+- Superseded radius-remapping and mass-function gate helper.
+- Superseded first contamination-controlled mass-function implementation.
+- Minimal TAP query test helper; full acquisition scripts are included.

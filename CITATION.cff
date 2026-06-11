@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: Claim-gated Gaia--HST/MGCS analysis software for FSR 1716
+message: If you use this software, please cite the archived Zenodo record and the associated manuscript.
+type: software
+authors:
+  - family-names: Turaev
+    given-names: S. J.
+version: 1.0.0
+date-released: 2026-06-11
+keywords:
+  - FSR 1716
+  - VVV-GC05
+  - globular clusters
+  - Gaia DR3
+  - HST
+  - MGCS
+  - artificial-star tests
+  - mass function
+  - proper motions
+license: MIT
